@@ -2,7 +2,7 @@
 layout: page
 title: Implicit Bending
 description: in progress
-img: assets/img/rhino.jpg
+img: #assets/img/rhino.jpg
 importance: 1
 category: work
 related_publications: true
