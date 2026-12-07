@@ -32,7 +32,7 @@ latest_posts:
 
 # Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
 ---
-I like math and rocks.
+I am a Computational and Applied Mathematics PhD candidate at the Colorado School of Mines. This webiste is largely a work in progress, but here are a few other websites to explore while you wait.
 
 Here are some useful links:
 * [Digital Library of Mathematical Functions](https://dlmf.nist.gov/)
